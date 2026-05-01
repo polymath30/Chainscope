@@ -5,7 +5,7 @@ const ethers = require('ethers')
 const { createProvider } = require('./provider')
 const { getUsdtContract, fetchTokenData } = require('./contract')
 const { formatUnits } = require('./utils')
-const { sampleActivity } = require('./mockData')
+const { sampleActivity } = require('./data')
 
 const app = express()
 app.use(cors())
